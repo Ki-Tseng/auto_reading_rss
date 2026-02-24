@@ -27,7 +27,7 @@ pip install -r requirements.txt
 # 千问 API Key (必需)
 export QWEN_API_KEY="your_qwen_api_key_here"
 
-# 飞书 Webhook URL (可选，脚本中已有默认值)
+# 飞书 Webhook URL (必需)
 export FEISHU_WEBHOOK_URL="https://open.feishu.cn/open-apis/bot/v2/hook/your_webhook_url"
 ```
 
